@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thomasts.site/sitemap.xml
+Sitemap: https://thomasts.eu/sitemap.xml

@@ -6,7 +6,7 @@
 Thomas (Thomakosdevs) is an IT student and software developer based in Greece. He specializes in web development, backend systems, Python, JavaScript, and Java.
 
 ## Official Links
-- Website: https://thomasts.site/
+- Website: https://thomasts.eu/
 - GitHub: https://github.com/Thomakosxd
 - Instagram: https://www.instagram.com/thomakosdevs
 - TikTok: https://www.tiktok.com/@thomakosdevs
