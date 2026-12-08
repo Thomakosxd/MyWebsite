@@ -1,13 +1,15 @@
 # Thomas (Thomakosdevs)
 
-> Personal portfolio and information about Thomas, also known online as Thomakosdevs.
+> Personal portfolio of Thomas (Thomakosdevs), an IT student and software developer in Greece building web applications, Discord bots, and Minecraft plugins.
 
-## About
-Thomas (Thomakosdevs) is an IT student and software developer based in Greece. He specializes in web development, backend systems, Python, JavaScript, and Java.
+## Pages
+- [Home](https://thomasts.eu/): Overview, background, programming languages, and featured projects.
+- [Projects](https://thomasts.eu/projects): Full list of Java plugins, Java mods, web applications, and Discord bots.
+- [Contact](https://thomasts.eu/contact): Contact form and links to social profiles.
 
-## Official Links
-- Website: https://thomasts.eu/
-- GitHub: https://github.com/Thomakosxd
-- Instagram: https://www.instagram.com/thomakosdevs
-- TikTok: https://www.tiktok.com/@thomakosdevs
-- YouTube: https://www.youtube.com/@thomakosdevs
+## Social & Profiles
+- [GitHub](https://github.com/Thomakosxd): Source code and open-source repositories.
+- [Instagram](https://www.instagram.com/thomakosdevs): Updates and developer posts.
+- [TikTok](https://www.tiktok.com/@thomakosdevs): Short coding and project videos.
+- [YouTube](https://www.youtube.com/@thomakosdevs): Video showcases and content.
+- [Discord](https://discord.gg/39GunFy577): Community and support server.
